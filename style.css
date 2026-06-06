@@ -1,0 +1,38 @@
+  body {
+            font-family: Arial; 
+            text-align:  center;
+            background: #f9f9f9;
+            padding: 2opx;
+       }
+
+ h1 {
+      color: #003366;  /* BLUE kwa Headline */
+     }
+
+ h2{
+     color: #333333;
+    }
+
+p strong {
+      color: red;       /* RED kwa price */
+      font-size; 20px;
+    }
+
+img {
+      border: 3px solid #003366;
+      border-radius: 8px;
+      margin: 10px auto;
+      display: block;
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+   }
+
+a {
+     background-color: #25D366;  /*  GREEN kwa Whatsapp */
+     color: white;
+     padding: 12px  25px;
+     text-decoration: none;
+     border-radius: 5px;
+     font-weight: bold;
+   }
